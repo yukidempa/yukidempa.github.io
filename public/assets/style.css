@@ -1,0 +1,186 @@
+@charset "utf-8";
+
+/*
+ここから全体
+*/
+
+:root {
+    --black: #333;
+    --white: #fff;
+    --yellow: #ddff00;
+    --cloud: #9bb6f2;
+    --pink: #ff00d0;
+    --blue: #1971ff;
+}
+
+* {
+    font-family: "Noto Sans JP", "Helvetica Neue", "Helvetica", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Arial", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    box-sizing: border-box;
+    /* -webkit-text-stroke: 8px var(--blue);
+    paint-order: stroke fill; */
+    color: var(--white);
+}
+
+body {
+    /* background-image: url("./image/background.jpg");
+    background-size: cover;
+    background-attachment: fixed; */
+    background-color: var(--black);
+    display: grid;
+    grid-template-columns: minmax(0, 30%) minmax(0, 70%);
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+    align-content: start;
+    /* padding-bottom: 80px; */
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        display: block;
+    }
+}
+
+/*
+ここからその他
+*/
+
+.sentence {
+    display: inline-block;
+    text-align: left;
+    width: 60%;
+    padding: 5px;
+    margin: 5px;
+}
+
+@media screen and (max-width: 768px) {
+    .sentence {
+        width: 90%;
+        padding: 5px auto;
+        margin: 5px auto;
+    }
+}
+
+.delete {
+    text-decoration: line-through;
+}
+
+.space {
+    height: 20vh;
+    grid-column: 1 / -1;
+    grid-row: 2;
+}
+
+/*
+ここからヘッダー
+*/
+
+header {
+    position: fixed;
+    top: 40vh;
+    left: 0;
+    width: 20vw;
+    max-width: 30%;
+    grid-column: 1;
+    padding: 20px 10px;
+    margin: 20px 10px;
+    text-align: center;
+    overflow: hidden;
+    transform: translateY(-50%);
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 10px auto;
+        left: auto;
+        top: auto;
+        padding: 20px 10px;
+    }
+}
+
+/*
+ここからsection
+*/
+
+section{
+    grid-column: 2;
+    width: 100%;
+    box-sizing: border-box;
+    align-self: start;
+    text-align: center;
+    margin-bottom: 10vh;
+}
+
+section:first-of-type {
+    margin-top: 0;
+}
+
+section h1 {
+    color: var(--white);
+}
+.cell {
+    background-color: var(--cloud);
+    align-content: space-around;
+    border-radius: 10px;
+    overflow: hidden;
+    height: auto;
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+.item {
+    display: inline-block;
+    background-color: var(--yellow);
+    list-style: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+@media screen and (max-width: 768px) {
+    .cell {
+        grid-template-columns: auto;
+    }
+    .item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        height: 80%;
+        margin: 0 auto;
+    }
+}
+.card-link {
+    text-decoration: none;
+    color: var(--cloud);
+}
+
+/*
+ここからフッター
+*/
+
+footer {
+    background-color: var(--black);
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+    grid-column: 1 / -1;
+    grid-row: 3;
+    width: 100%;
+}
+footer small {
+    display: block;
+    padding: 5px;
+    text-align: right;
+}

@@ -1,0 +1,72 @@
+---
+const favorites = [
+  'ペンギン・ハイウェイ',
+  '新世紀エヴァンゲリオン',
+  'ソードアート・オンライン',
+  '君に回帰線',
+  'アイドルマスターシンデレラガールズU149',
+  '2001年宇宙の旅',
+  '攻殻機動隊',
+  '万物理論',
+  'これからの「正義」の話をしよう',
+  'ラストエンペラー',
+];
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yuki Dempa</title>
+    <meta name="description" content="Yuki Dempa's personal website." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="/assets/sanitize.css" />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Yuki Dempa</h1>
+    </header>
+
+    <section class="sentence">
+      <div>こんにちは〜</div>
+      <div>有機電波(yuki_dempa)は、知性が実現する未来に理想を持ち、メタレベルの理解と対象レベルの理解を共に重視し、実験と連帯を怠ることに注意し、d/accを掲げる人型の概念です。</div>
+      <div>東京の高校生。18才。リバタリアン連合に所属しています。</div>
+      <div>好きなもの:同人誌即売会、プライバシー、分散型SNS、SF、めぐみん、初音ミク、篠澤広、スポメニック、ASMR、稲葉曇、きくお、hyperflip</div>
+      <h2>私を構成するコンテンツ10選</h2>
+      <ul>
+        {favorites.map((favorite) => <li>{favorite}</li>)}
+      </ul>
+    </section>
+
+    <section class="sentence">
+      <ul class="cell">
+        <h1>コンテンツなど</h1>
+      </ul>
+    </section>
+
+    <section class="sentence">
+      <ul class="cell">
+        <h1>リンク</h1>
+      </ul>
+      <h1>寄付</h1>
+      <ul>
+        <li>lightning: yuki_dempa@cake.cash</li>
+        <li>BTC: bc1qf33nv4cnvt4negmxlknff7lf90cehgyu0fx3sj</li>
+        <li>XMR: 86D63FHvvUt9ejaMbuL9BkZyxehiW7S6UVtnSPshynnCdrDkRpjeiTZYNcEoYMk4BH73QPBjZuXJVKE2226DRSwLT3ZBpDF</li>
+      </ul>
+    </section>
+    <div class="space"></div>
+
+    <footer>
+      <div class="sentence">
+        <p>Email: yuki_dempa@proton.me</p>
+        <p>Nostr: <a href="https://nostter.app/nprofile1qqsxs6x722rzuflrlp9am2gtj65sy8lxg2l8ragwa4vvjtg8gfqcuccekh4y5">npub1dp5du55x9cn787ztmk5sh94fqg07vs47w86sam2ceykswsjp3e3svcfyk6</a></p>
+        <p>Twitter: <a href="https://twitter.com/organic_dempa">@organic_dempa</a></p>
+        <p>SimpleX: <a href="https://smp12.simplex.im/a#-hSgxRvsMNThmVBmEyzmopYji49YRZ95myg5ONVOFk8">https://smp12.simplex.im/a#-hSgxRvsMNThmVBmEyzmopYji49YRZ95myg5ONVOFk8</a></p>
+      </div>
+      <small>特に記載のない投稿はCC0です。</small>
+    </footer>
+  </body>
+</html>
